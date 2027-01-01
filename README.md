@@ -263,3 +263,7 @@ This project follows a [Code of Conduct](CODE_OF_CONDUCT.md). By participating, 
 ## License
 
 MIT — see [LICENSE](LICENSE) for details.
+
+## About ZySec AI
+
+ZySec AI is a sovereign AI and security company in Abu Dhabi, UAE. We help governments and regulated organisations stay secure and in control as AI, blockchain and quantum change how they work. https://www.zysec.ai
